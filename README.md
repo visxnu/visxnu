@@ -1,109 +1,72 @@
-![My card name](https://cardivo.vercel.app/api?name=VISHNU%20V%20UNNIKRISHNAN&description=Hi,%20I%27m%20a%20AI%20Developer%20and%20i%27m%2022%20y.o.%20Nice%20to%20meet%20you%20%F0%9F%91%8B&image=https://avatars.githubusercontent.com/u/180770370?v=4?v=4&backgroundColor=%23ecf0f1&instagram=_visx.nu&linkedin=visxu&github=visxnu&twitter=Visx_nu&pattern=ticTacToe&colorPattern=%23eaeaea)
+<a href="https://me.visxnu.workers.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Vishnu V Unnikrishnan. AI Engineer, Data Analyst, Software Developer, based in Ajman, UAE. I build AI systems, data products and web apps, and I measure whether they work.">
+  </picture>
+</a>
 
+<p>
+  <a href="https://me.visxnu.workers.dev"><img src="https://img.shields.io/badge/Portfolio-me.visxnu.workers.dev-14161a?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/visxu"><img src="https://img.shields.io/badge/LinkedIn-visxu-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:vishnuu1690@gmail.com"><img src="https://img.shields.io/badge/Email-vishnuu1690%40gmail.com-575c66?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=visxnu&label=Visitors%20count&color=10d9c3&style=plastic" alt="visxnu" /> </p>
-</br>
 
-<div align="center"> 
-  <a href="mailto:vishnuu1690@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://wa.me/919747836747" target="_blank">
-    <img src="https://img.shields.io/badge/whatsapp-008000?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://instagram.com/_visx.nu" target="_blank">
-     <img src="https://img.shields.io/badge/instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
+I'm an engineer with about two years of industry experience: a full stack development internship, and 1.5 years training 500+ students in AI, data and Python. I ship LLM agents, ML services, analyses and web apps end to end, with tests and numbers to back them up.
 
+Based in **Ajman, UAE**, open to roles across the UAE. The portfolio has a tailored view and CV for each role:
+**[AI Engineer](https://me.visxnu.workers.dev/ai)** · **[Data Analyst](https://me.visxnu.workers.dev/data)** · **[Software Developer](https://me.visxnu.workers.dev/dev)**
 
-</div>
+## Selected work
 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-  <!-- Popular Programming Languages -->
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html logo" />
-  
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo" />
-  
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" />
-  
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="python logo" />
-  
-  <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo" />
-  
-  <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo" />
-  
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cpp logo" />
-  
-  <!-- Web Frameworks -->
-  
-  
-  <img src="https://skillicons.dev/icons?i=django" height="40" alt="django logo" />
-  
-  <!-- Databases -->
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo" />
-  
-  
-  <!-- Tools -->
-  
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo" />
-  
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" />
-  
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
-  
-  <img src="https://skillicons.dev/icons?i=gitlab" height="40" alt="gitlab logo" />
-  
-  
-  <!-- Operating Systems -->
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo" />
-  
-  <img src="https://skillicons.dev/icons?i=ubuntu" height="40" alt="ubuntu logo" />
-  
-  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="windows logo" />
-</div>
+| Project | What it is | Result | Links |
+| :-- | :-- | :-- | :-- |
+| **[ShopAssist](https://github.com/visxnu/shopassist-ai-agent)** | Gemini tool-calling support agent that tracks, refunds and cancels orders, behind layered guardrails and a confirm-before-action gate | **100%** task success and zero unsafe actions on a 38-scenario evaluation suite | [Demo](https://shopassist-qyi7.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/shopassist) |
+| **[FraudShield](https://github.com/visxnu/fraudshield-upi-fraud-detection)** | Real-time UPI fraud detection: XGBoost, a shared streaming feature pipeline, a ~1 ms FastAPI scoring service, drift monitoring | **97.2%** of fraud caught at a 0.1% false-alarm rate (rules baseline: 34.2%) | [Dashboard](https://fraudshield-rjr9.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/fraudshield) |
+| **[DocuMind](https://github.com/visxnu/documind-rag-assistant)** | RAG assistant for PDFs with hybrid search (BM25 + embeddings, Reciprocal Rank Fusion) | Every answer cites its file and page, and it refuses when the answer isn't there | [Case study](https://me.visxnu.workers.dev/work/documind) |
+| **[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)** | E-commerce analytics in SQL (CTEs, window functions, cohorts, RFM) and a checkout A/B test | 30% discounts were loss-making; **+17%** conversion lift (95% CI, p < 0.001) | [A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html) · [Case study](https://me.visxnu.workers.dev/work/ecommerce-analytics) |
+| **[Starbucks nutrition dashboard](https://github.com/visxnu/Starbucks-PowerBi-Dashboard)** | Interactive Power BI dashboard with DAX KPI cards and slicers | 242 drinks across 9 categories; Frappuccinos average 57 g of sugar | |
+| **[This portfolio](https://github.com/visxnu/vishnu-portfolio)** | Astro site with a role lens, command palette and live GitHub activity, tested with Playwright and axe | One site, three tailored CVs | [Live](https://me.visxnu.workers.dev) |
 
-</div>
+Datasets in FraudShield and the analyst projects are simulated with fixed seeds, so every number can be reproduced from the repo.
 
-<br/>
-<hr/>
-<div align="right">
-  <h2></h2>
-</div>  
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
+## Toolkit
 
+| AI & ML | Data | Software |
+| :-- | :-- | :-- |
+| LLM agents, tool calling, RAG, hybrid search, guardrails, LLM evaluation | SQL (CTEs, window functions), PostgreSQL, MySQL | Python, JavaScript, TypeScript |
+| OpenAI and Gemini APIs, LangChain, Chroma | Excel (pivot tables, XLOOKUP, Power Query) | FastAPI, Django, Flask, Node.js, React |
+| Scikit-learn, XGBoost, TensorFlow, Keras, SHAP | Power BI (DAX), Tableau, Matplotlib | REST APIs, SQLAlchemy, MongoDB |
+| MLflow, drift monitoring, real-time model serving | Pandas, NumPy, SciPy, A/B testing, cohort and RFM analysis | Docker, AWS, GitHub Actions CI/CD, pytest |
 
-![snake gif](https://github.com/visxnu/visxnu/blob/output/github-snake.svg)
-</div>
+## Experience
 
-<hr/>
+- **Full Stack Development Intern**, FloNeo Technologies, Kollam · Sep–Dec 2026
+  Full stack features with React and Node.js, REST APIs and LLM integrations, SQL and NoSQL data.
+- **IT Engineer (AI/ML Technical Trainer)**, IPCS Global Solutions, Bangalore · Apr 2025–Sep 2026
+  Trained 500+ students in data science and AI, mentored 250+ end-to-end projects, seminars for 1,000+ attendees.
+- **Education:** Diploma in Artificial Intelligence (Learn Logic AI, 2025) · Diploma in Computer Engineering (Govt. Polytechnic College, Kasaragod, 2024)
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=visxnu&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=visxnu&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=visxnu&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-  
-</div>
+## Activity
 
-<br/><br/>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
+    <img src="profile/stats-light.svg" height="170" alt="GitHub activity: stars, commits, pull requests, issues and contributions">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/langs-dark.svg">
+    <img src="profile/langs-light.svg" height="170" alt="Most used languages across public repositories">
+  </picture>
+</p>
 
-<hr/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
+  <img src="profile/streak-light.svg" width="850" alt="Contribution streak: total contributions, current streak and longest streak">
+</picture>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/visxnu/visxnu/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/visxnu/visxnu/output/github-snake.svg" width="100%" alt="Contribution graph drawn as an animated snake">
+</picture>
 
-<div align="center">
-<a href='https://ko-fi.com/visxmu' target='_blank'><img height='64' style='border:0px;height:64px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-</div>
-
-<br/>
-
-
-</details>
-</br></br>
-
-
+<sub>Cards are rebuilt daily from the GitHub API by <a href=".github/workflows/profile-cards.yml">a workflow in this repo</a>, so they show real, public numbers.</sub>

@@ -1,0 +1,95 @@
+name: Update profile cards
+
+# Builds the stats, languages and streak cards as static SVGs in profile/,
+# so the README never depends on a shared, rate-limited public server.
+# Data comes straight from the GitHub API, so every number is real.
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # daily, 06:30 in the UAE
+  workflow_dispatch:
+  push:
+    branches: [main, "claude/**"] # PREVIEW: drop "claude/**" before merging
+    paths:
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+env:
+  # Palette shared with the portfolio (me.visxnu.workers.dev)
+  LIGHT: bg_color=f6f7f4&title_color=14161a&text_color=575c66&icon_color=1d45d0&border_color=dee0db&ring_color=1d45d0&border_radius=10
+  DARK: bg_color=13161b&title_color=ecedea&text_color=a0a6ae&icon_color=7c9bff&border_color=2a2e35&ring_color=7c9bff&border_radius=10
+  STATS: show_icons=true&hide_rank=true&include_all_commits=true&custom_title=GitHub%20activity&card_width=420
+  LANGS: layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&custom_title=Most%20used%20languages
+  STREAK_LIGHT: background=f6f7f4&border=dee0db&stroke=dee0db&ring=1d45d0&fire=c2410c&currStreakNum=14161a&sideNums=14161a&currStreakLabel=1d45d0&sideLabels=575c66&dates=575c66&border_radius=10&timezone=Asia/Dubai&disable_animations=true&card_width=850&card_height=180
+  STREAK_DARK: background=13161b&border=2a2e35&stroke=2a2e35&ring=7c9bff&fire=ff8a57&currStreakNum=ecedea&sideNums=ecedea&currStreakLabel=7c9bff&sideLabels=a0a6ae&dates=a0a6ae&border_radius=10&timezone=Asia/Dubai&disable_animations=true&card_width=850&card_height=180
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&${{ env.STATS }}&${{ env.LIGHT }}
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Stats (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&${{ env.STATS }}&${{ env.DARK }}
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Languages (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS }}&${{ env.LIGHT }}
+          path: profile/langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Languages (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&${{ env.LANGS }}&${{ env.DARK }}
+          path: profile/langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Streak (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK_LIGHT }}
+          path: profile/streak-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Streak (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&${{ env.STREAK_DARK }}
+          path: profile/streak-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update profile cards" || exit 0
+          git pull --rebase
+          git push
