@@ -25,7 +25,7 @@ env:
   LIGHT: bg_color=f6f7f4&title_color=14161a&text_color=575c66&icon_color=1d45d0&border_color=dee0db&ring_color=1d45d0&border_radius=10
   DARK: bg_color=13161b&title_color=ecedea&text_color=a0a6ae&icon_color=7c9bff&border_color=2a2e35&ring_color=7c9bff&border_radius=10
   STATS: show_icons=true&hide_rank=true&hide=contribs&disable_animations=true&include_all_commits=true&custom_title=GitHub%20activity&card_width=420
-  LANGS: disable_animations=true&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=420&custom_title=Most%20used%20languages
+  LANGS: disable_animations=true&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=460&custom_title=Most%20used%20languages
   STREAK_LIGHT: background=f6f7f4&border=dee0db&stroke=dee0db&ring=1d45d0&fire=c2410c&currStreakNum=14161a&sideNums=14161a&currStreakLabel=1d45d0&sideLabels=575c66&dates=575c66&border_radius=10&timezone=Asia/Dubai&disable_animations=true&card_width=850&card_height=180
   STREAK_DARK: background=13161b&border=2a2e35&stroke=2a2e35&ring=7c9bff&fire=ff8a57&currStreakNum=ecedea&sideNums=ecedea&currStreakLabel=7c9bff&sideLabels=a0a6ae&dates=a0a6ae&border_radius=10&timezone=Asia/Dubai&disable_animations=true&card_width=850&card_height=180
 
