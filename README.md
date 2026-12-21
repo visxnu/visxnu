@@ -40,9 +40,9 @@ Datasets in FraudShield and the analyst projects are simulated with fixed seeds,
 
 ## Experience
 
-- **Full Stack Development Intern**, FloNeo Technologies, Kollam · Sep–Dec 2026
+- **Full Stack Development Intern**, FloNeo Technologies, Kollam · Sep–Dec 2026<br>
   Full stack features with React and Node.js, REST APIs and LLM integrations, SQL and NoSQL data.
-- **IT Engineer (AI/ML Technical Trainer)**, IPCS Global Solutions, Bangalore · Apr 2025–Sep 2026
+- **IT Engineer (AI/ML Technical Trainer)**, IPCS Global Solutions, Bangalore · Apr 2025–Sep 2026<br>
   Trained 500+ students in data science and AI, mentored 250+ end-to-end projects, seminars for 1,000+ attendees.
 - **Education:** Diploma in Artificial Intelligence (Learn Logic AI, 2025) · Diploma in Computer Engineering (Govt. Polytechnic College, Kasaragod, 2024)
 
