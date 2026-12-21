@@ -18,14 +18,23 @@ Based in **Ajman, UAE**, open to roles across the UAE. The portfolio has a tailo
 
 ## Selected work
 
-| Project | What it is | Result | Links |
-| :-- | :-- | :-- | :-- |
-| **[ShopAssist](https://github.com/visxnu/shopassist-ai-agent)** | Gemini tool-calling support agent that tracks, refunds and cancels orders, behind layered guardrails and a confirm-before-action gate | **100%** task success and zero unsafe actions on a 38-scenario evaluation suite | [Demo](https://shopassist-qyi7.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/shopassist) |
-| **[FraudShield](https://github.com/visxnu/fraudshield-upi-fraud-detection)** | Real-time UPI fraud detection: XGBoost, a shared streaming feature pipeline, a ~1 ms FastAPI scoring service, drift monitoring | **97.2%** of fraud caught at a 0.1% false-alarm rate (rules baseline: 34.2%) | [Dashboard](https://fraudshield-rjr9.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/fraudshield) |
-| **[DocuMind](https://github.com/visxnu/documind-rag-assistant)** | RAG assistant for PDFs with hybrid search (BM25 + embeddings, Reciprocal Rank Fusion) | Every answer cites its file and page, and it refuses when the answer isn't there | [Case study](https://me.visxnu.workers.dev/work/documind) |
-| **[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)** | E-commerce analytics in SQL (CTEs, window functions, cohorts, RFM) and a checkout A/B test | 30% discounts were loss-making; **+17%** conversion lift (95% CI, p < 0.001) | [A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html) · [Case study](https://me.visxnu.workers.dev/work/ecommerce-analytics) |
-| **[Starbucks nutrition dashboard](https://github.com/visxnu/Starbucks-PowerBi-Dashboard)** | Interactive Power BI dashboard with DAX KPI cards and slicers | 242 drinks across 9 categories; Frappuccinos average 57 g of sugar | |
-| **[This portfolio](https://github.com/visxnu/vishnu-portfolio)** | Astro site with a role lens, command palette and live GitHub activity, tested with Playwright and axe | One site, three tailored CVs | [Live](https://me.visxnu.workers.dev) |
+**[ShopAssist](https://github.com/visxnu/shopassist-ai-agent)** · AI customer support agent with guardrails · [Live demo](https://shopassist-qyi7.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/shopassist)<br>
+Gemini tool-calling agent that tracks, refunds and cancels orders behind layered guardrails and a confirm-before-action gate. **100% task success and zero unsafe actions** on a 38-scenario evaluation suite, with 108 automated tests in CI.
+
+**[FraudShield](https://github.com/visxnu/fraudshield-upi-fraud-detection)** · Real-time UPI fraud detection with MLOps · [Dashboard](https://fraudshield-rjr9.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/fraudshield)<br>
+XGBoost on 540K simulated payments, a shared streaming feature pipeline, a ~1 ms FastAPI scoring service with SHAP reason codes, and drift monitoring. **Catches 97.2% of fraud at a 0.1% false-alarm rate**, against 34.2% for a rules baseline.
+
+**[DocuMind](https://github.com/visxnu/documind-rag-assistant)** · RAG document assistant with citations · [Case study](https://me.visxnu.workers.dev/work/documind)<br>
+Hybrid retrieval (BM25 + embeddings, merged with Reciprocal Rank Fusion) with an evaluation harness. **Every answer cites its file and page**, and it refuses when the answer isn't in the documents.
+
+**[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)** · SQL analytics and an A/B test · [A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html) · [Case study](https://me.visxnu.workers.dev/work/ecommerce-analytics)<br>
+Revenue, cohort retention and RFM in SQL with CTEs and window functions, which showed **30% discounts were loss-making**, plus a 48K-user checkout experiment with a **+17% conversion lift** (95% CI, p < 0.001).
+
+**[Starbucks nutrition dashboard](https://github.com/visxnu/Starbucks-PowerBi-Dashboard)** · Power BI and DAX<br>
+Interactive dashboard comparing **242 drinks across 9 categories** with DAX KPI cards and slicers.
+
+**[This portfolio](https://github.com/visxnu/vishnu-portfolio)** · Astro, TypeScript · [Live site](https://me.visxnu.workers.dev)<br>
+One site with a role lens, command palette and live GitHub activity, tested with Playwright and axe.
 
 Datasets in FraudShield and the analyst projects are simulated with fixed seeds, so every number can be reproduced from the repo.
 

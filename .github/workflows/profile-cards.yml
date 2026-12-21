@@ -9,7 +9,7 @@ on:
     - cron: "30 2 * * *" # daily, 06:30 in the UAE
   workflow_dispatch:
   push:
-    branches: [main, "claude/**"] # PREVIEW: drop "claude/**" before merging
+    branches: [main]
     paths:
       - ".github/workflows/profile-cards.yml"
 
