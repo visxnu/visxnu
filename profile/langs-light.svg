@@ -1,8 +1,8 @@
 
       <svg
-        width="420"
+        width="460"
         height="190"
-        viewBox="0 0 420 190"
+        viewBox="0 0 460 190"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -100,7 +100,7 @@
           rx="10"
           height="99%"
           stroke="#dee0db"
-          width="419"
+          width="459"
           fill="#f6f7f4"
           stroke-opacity="1"
         />
@@ -130,7 +130,7 @@
       
   
       <mask id="rect-mask">
-          <rect x="0" y="0" width="370" height="8" fill="white" rx="5"/>
+          <rect x="0" y="0" width="410" height="8" fill="white" rx="5"/>
         </mask>
         
         <rect
@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="237.86"
+          width="263.57"
           height="8"
           fill="#DA5B0B"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="237.86"
+          x="263.57"
           y="0"
-          width="44.5"
+          width="49.32"
           height="8"
           fill="#3572A5"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="282.36"
+          x="312.89"
           y="0"
-          width="33.57"
+          width="37.2"
           height="8"
           fill="#e34c26"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="315.93"
+          x="350.09"
           y="0"
-          width="23.29"
+          width="25.8"
           height="8"
           fill="#663399"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="339.22"
+          x="375.89"
           y="0"
-          width="14"
+          width="15.51"
           height="8"
           fill="#f1e05a"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="353.22"
+          x="391.4"
           y="0"
-          width="16.58"
+          width="17.3"
           height="8"
           fill="#c6538c"
         />
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="359.8"
+          x="398.7"
           y="0"
-          width="15.559999999999999"
+          width="16.16"
           height="8"
           fill="#3178c6"
         />
@@ -206,9 +206,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="365.36"
+          x="404.86"
           y="0"
-          width="14.64"
+          width="15.14"
           height="8"
           fill="#ff5a03"
         />
