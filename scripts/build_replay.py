@@ -71,7 +71,8 @@ def build(theme, fonts, phone=False):
             g.append(f'<text x="{nx + 44}" y="{ny + 22}" font-size="16" fill="{c["soft"]}">{escape(detail)}</text>')
         body.append(f'<g class="m m{i}">{"".join(g)}</g>')
         start = 2 + i * 6.5
-        css.append(f"@keyframes m{i}{{0%,{start}%{{opacity:0}}{start + 2}%,97%{{opacity:1}}100%{{opacity:0}}}}.m{i}{{animation-name:m{i}}}")
+        if i:  # the first message never fades, so the picture is never empty
+            css.append(f"@keyframes m{i}{{0%,{start}%{{opacity:0}}{start + 2}%,97%{{opacity:1}}100%{{opacity:0}}}}.m{i}{{animation-name:m{i}}}")
         y += h + 16 + (76 if phone and note else 0)
     height = y + (12 if phone else 24)
     heads = "" if phone else f'''<text x="48" y="56" font-size="21" font-weight="600" fill="{c["ink"]}">What the customer sees</text>
