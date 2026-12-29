@@ -24,8 +24,11 @@ Gemini tool-calling agent that tracks, refunds and cancels orders behind layered
 **[FraudShield](https://github.com/visxnu/fraudshield-upi-fraud-detection)** · Real-time UPI fraud detection with MLOps · [Dashboard](https://fraudshield-rjr9.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/fraudshield)<br>
 XGBoost on 540K simulated payments, a shared streaming feature pipeline, a ~1 ms FastAPI scoring service with SHAP reason codes, and drift monitoring. **Catches 97.2% of fraud at a 0.1% false-alarm rate**, against 34.2% for a rules baseline.
 
-**[DocuMind](https://github.com/visxnu/documind-rag-assistant)** · RAG document assistant with citations · [Case study](https://me.visxnu.workers.dev/work/documind)<br>
+**[DocuMind](https://github.com/visxnu/documind-rag-assistant)** · RAG document assistant with citations · [Live demo](https://documind-ymnj.onrender.com) · [Case study](https://me.visxnu.workers.dev/work/documind)<br>
 Hybrid retrieval (BM25 + embeddings, merged with Reciprocal Rank Fusion) with an evaluation harness. **Every answer cites its file and page**, and it refuses when the answer isn't in the documents.
+
+**[Dubai buy-to-let](https://github.com/visxnu/dubai-buy-to-let)** · Rental yield analysis on real open data · PostgreSQL, SQL, Python<br>
+Compares 109,705 flat sales with 67,384 rent contracts from the Dubai Land Department, matched building by building. **Dubai Production City leads 62 areas at 9.3% gross yield**, against 6.4% for the median area.
 
 **[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)** · SQL analytics and an A/B test · [A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html) · [Case study](https://me.visxnu.workers.dev/work/ecommerce-analytics)<br>
 Revenue, cohort retention and RFM in SQL with CTEs and window functions, which showed **30% discounts were loss-making**, plus a 48K-user checkout experiment with a **+17% conversion lift** (95% CI, p < 0.001).
