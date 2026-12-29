@@ -62,23 +62,14 @@ Datasets in FraudShield and the analyst projects are simulated with fixed seeds,
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
-    <img src="profile/stats-light.svg" height="170" alt="GitHub activity: stars, commits, pull requests, issues and contributions">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/langs-dark.svg">
     <img src="profile/langs-light.svg" height="170" alt="Most used languages across public repositories">
   </picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
-  <img src="profile/streak-light.svg" width="850" alt="Contribution streak: total contributions, current streak and longest streak">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/visxnu/visxnu/output/github-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/visxnu/visxnu/output/github-snake.svg" width="100%" alt="Contribution graph drawn as an animated snake">
 </picture>
 
-<sub>Cards are rebuilt daily from the GitHub API by <a href=".github/workflows/profile-cards.yml">a workflow in this repo</a>, so they show real, public numbers.</sub>
+<sub>The language card is rebuilt daily from the GitHub API by <a href=".github/workflows/profile-cards.yml">a workflow in this repo</a>, so it shows real, public numbers.</sub>
