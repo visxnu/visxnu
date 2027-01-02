@@ -38,6 +38,7 @@ I build AI that acts safely, and I test it before I trust it.
 I start with the business question and finish with a recommendation.
 
 - **[Dubai buy-to-let](https://github.com/visxnu/dubai-buy-to-let)**: which areas earn the most rent for the price, from 109,705 real sales. [Open the dashboard](https://visxnu.github.io/dubai-buy-to-let/dashboard/)
+- **[UAE junior tech jobs](https://github.com/visxnu/uae-junior-tech-jobs)**: which skills UAE job ads ask for, and how many insist on a degree. [Try the page](https://visxnu.github.io/uae-junior-tech-jobs/)
 - **[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)**: a checkout test with a clear answer, and discounts that were losing money. [Open the A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html)
 - **[Starbucks nutrition dashboard](https://github.com/visxnu/Starbucks-PowerBi-Dashboard)**: 242 drinks compared in Power BI.
 
@@ -148,6 +149,9 @@ Hybrid retrieval (BM25 + embeddings, merged with Reciprocal Rank Fusion) with an
 
 **[Dubai buy-to-let](https://github.com/visxnu/dubai-buy-to-let)** · Rental yield analysis on real open data · PostgreSQL, SQL, Python<br>
 Compares 109,705 flat sales with 67,384 rent contracts from the Dubai Land Department, matched building by building. **Dubai Production City leads 62 areas at 9.3% gross yield**, against 6.4% for the median area.
+
+**[UAE junior tech jobs](https://github.com/visxnu/uae-junior-tech-jobs)** · What job ads ask for · Python, SQL, SQLite, JavaScript · [Live page](https://visxnu.github.io/uae-junior-tech-jobs/)<br>
+Turns notes on UAE junior tech ads into skills, experience and degree counts, with the limits of a small hand-picked sample stated openly. **Tick the skills you know to see which ads name them.**
 
 **[Data analyst portfolio](https://github.com/visxnu/data-analyst-portfolio)** · SQL analytics and an A/B test · [A/B dashboard](https://visxnu.github.io/data-analyst-portfolio/project2_ab_test_funnel_analysis/reports/dashboard.html) · [Case study](https://me.visxnu.workers.dev/work/ecommerce-analytics)<br>
 Revenue, cohort retention and RFM in SQL with CTEs and window functions, which showed **30% discounts were loss-making**, plus a 48K-user checkout experiment with a **+17% conversion lift** (95% CI, p < 0.001).
